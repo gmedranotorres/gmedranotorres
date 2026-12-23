@@ -63,7 +63,7 @@ For a Data for Decisions team project at UChicago, I helped develop [MortgageMat
 
 ### More from Design, Build, Ship
 
-From the same course, Design, Build, Ship:
+Other projects from the same course:
 
 - [**Estaciones**](https://github.com/gmedranotorres/estaciones): a [live Divvy station tracker](https://projectdbs-a5-live-data-system.vercel.app) that updates only the stations that changed
 - [**Seguimiento**](https://github.com/gmedranotorres/seguimiento): a job-application tracker built around a weekly follow-up check-in, with sign-in and job search
