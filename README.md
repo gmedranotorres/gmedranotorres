@@ -74,7 +74,7 @@ Other projects from the same course:
 
 - [**Estaciones**](https://github.com/gmedranotorres/estaciones): a [live Divvy station tracker](https://projectdbs-a5-live-data-system.vercel.app) that updates only the stations that changed
 - [**Seguimiento**](https://github.com/gmedranotorres/seguimiento): a job-application tracker built around a weekly follow-up check-in, with sign-in and job search
-- [**Hyde Park Study Spots**](https://github.com/gmedranotorres/hyde-park-study-spots): a study-spot guide for UChicago students, built on three mood boards and my own design system
+- [**Hyde Park Study Spots**](https://github.com/gmedranotorres/hyde-park-study-spots): a [study-spot guide](https://hyde-park-study-spots.vercel.app) for UChicago students, built on three mood boards and my own design system
 - [**Landing page prototypes**](https://github.com/gmedranotorres/landing-page-prototypes): [twenty-five versions](https://gmedranotorres.github.io/landing-page-prototypes/) of my landing page, from wide exploration to one final design
 
 ---
