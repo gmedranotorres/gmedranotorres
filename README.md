@@ -14,11 +14,11 @@ I enjoy working through the entire life of a data project: understanding the pro
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**Patrocinio**](https://github.com/gmedranotorres/projectdbs/tree/main/patrocinio) · [live](https://projectdbs-patrociniov1.vercel.app) | Shows which Chicago employers file visas for data roles, and which of them are hiring now | Next.js, TypeScript, Supabase, Python |
+| [**Patrocinio**](https://github.com/gmedranotorres/patrocinio) · [live](https://projectdbspatrociniov2.vercel.app) | Shows which Chicago employers file visas for data roles, and which of them are hiring now | Next.js, TypeScript, Supabase, Python |
 | [**State Housing Reform Simulator**](https://github.com/gmedranotorres/housing-reform-simulator) · [live](https://wisconsin-housing-reform.streamlit.app/) | Estimates how many more homes a state gets from ADUs, no parking minimums, or lower fees, with a range for each | Python, Streamlit, Census data |
 | [**COFI Community Outreach Dashboard**](https://github.com/gmedranotorres/cofi-dashboard) · [live](https://gmedranotorres.github.io/cofi-dashboard/) | Maps a nonprofit's door-knocking and outreach across Chicago neighborhoods, updated from field reports | JavaScript, Leaflet, Google Apps Script |
 | [**MortgageMatch**](https://github.com/uchicago-2026-capp30122/project-data-4-decisions) | Dashboard of mortgage approvals and denials across Illinois counties, lenders, and incomes | Python, pandas, Dash, Altair |
-| [**Estaciones**](https://github.com/gmedranotorres/projectdbs/tree/main/a5-live-data-system) · [live](https://projectdbs-a5-live-data-system.vercel.app) | Follows Divvy bike stations live, without refreshing | Next.js, Supabase, cron worker |
+| [**Estaciones**](https://github.com/gmedranotorres/estaciones) · [live](https://projectdbs-a5-live-data-system.vercel.app) | Follows Divvy bike stations live, without refreshing | Next.js, Supabase, cron worker |
 
 ---
 
@@ -26,7 +26,7 @@ I enjoy working through the entire life of a data project: understanding the pro
 
 ### Patrocinio: which Chicago employers sponsor visas for data jobs
 
-International students searching for US jobs can't easily tell which ones are open to them. [Patrocinio](https://projectdbs-patrociniov1.vercel.app) combines U.S. Department of Labor visa filings with live job boards to show which Chicago employers have filed for visas for data roles, and which of those employers are hiring now.
+International students searching for US jobs can't easily tell which ones are open to them. [Patrocinio](https://projectdbspatrociniov2.vercel.app) ([code](https://github.com/gmedranotorres/patrocinio)) combines U.S. Department of Labor visa filings with live job boards to show which Chicago employers have filed for visas for data roles, and which of those employers are hiring now.
 
 - Reduced 2.4 million federal filing records (four Excel files, 420 MB) to the 10,385 Chicago filings and grouped them by employer
 - Wrote rules that sort job titles into five data role families, tested on real titles, so "Collections Analyst" no longer counts as a data job
@@ -63,7 +63,12 @@ For a Data for Decisions team project at UChicago, I helped develop [MortgageMat
 
 ### More from Design, Build, Ship
 
-My [Design, Build, Ship](https://github.com/gmedranotorres/projectdbs) work also includes **Estaciones**, a [live Divvy station tracker](https://projectdbs-a5-live-data-system.vercel.app) that updates only the stations that changed, and **Seguimiento**, a [job-application tracker](https://projectdbsa3.vercel.app) built around a weekly follow-up check-in.
+From the same course, Design, Build, Ship:
+
+- [**Estaciones**](https://github.com/gmedranotorres/estaciones): a [live Divvy station tracker](https://projectdbs-a5-live-data-system.vercel.app) that updates only the stations that changed
+- [**Seguimiento**](https://github.com/gmedranotorres/seguimiento): a job-application tracker built around a weekly follow-up check-in, with sign-in and job search
+- [**Hyde Park Study Spots**](https://github.com/gmedranotorres/hyde-park-study-spots): a study-spot guide for UChicago students, built on three mood boards and my own design system
+- [**Landing page prototypes**](https://github.com/gmedranotorres/landing-page-prototypes): [twenty-five versions](https://gmedranotorres.github.io/landing-page-prototypes/) of my landing page, from wide exploration to one final design
 
 ---
 
