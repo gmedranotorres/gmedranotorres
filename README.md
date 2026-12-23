@@ -4,6 +4,8 @@
 
 Hello! I'm Gabriela, a fisheries engineer and former business intelligence analyst now pursuing an [M.S. in Computational Analysis and Public Policy](https://capp.uchicago.edu/) at the University of Chicago (expected June 2027).
 
+🌐 [gmedranotorres.github.io](https://gmedranotorres.github.io) · [LinkedIn](https://www.linkedin.com/in/gabrielam1995/) · gmedranotorres@uchicago.edu
+
 I enjoy working through the entire life of a data project: understanding the problem, organizing imperfect information, choosing an appropriate method, and presenting the result in a form that people can actually use.
 
 > My favorite projects begin with a messy, real-world question and end with a useful, understandable tool.
@@ -17,7 +19,7 @@ I enjoy working through the entire life of a data project: understanding the pro
 | [**Patrocinio**](https://github.com/gmedranotorres/patrocinio) · [live](https://projectdbspatrociniov2.vercel.app) | Shows which Chicago employers file visas for data roles, and which of them are hiring now | Next.js, TypeScript, Supabase, Python |
 | [**State Housing Reform Simulator**](https://github.com/gmedranotorres/housing-reform-simulator) · [live](https://wisconsin-housing-reform.streamlit.app/) | Estimates how many more homes a state gets from ADUs, no parking minimums, or lower fees, with a range for each | Python, Streamlit, Census data |
 | [**COFI Community Outreach Dashboard**](https://github.com/gmedranotorres/cofi-dashboard) · [live](https://gmedranotorres.github.io/cofi-dashboard/) | Maps a nonprofit's door-knocking and outreach across Chicago neighborhoods, updated from field reports | JavaScript, Leaflet, Google Apps Script |
-| [**MortgageMatch**](https://github.com/uchicago-2026-capp30122/project-data-4-decisions) | Dashboard of mortgage approvals and denials across Illinois counties, lenders, and incomes | Python, pandas, Dash, Altair |
+| [**MortgageMatch**](https://github.com/gmedranotorres/mortgagematch) | Dashboard of mortgage approvals and denials across Illinois counties, lenders, and incomes | Python, pandas, Dash, Altair |
 | [**Estaciones**](https://github.com/gmedranotorres/estaciones) · [live](https://projectdbs-a5-live-data-system.vercel.app) | Follows Divvy bike stations live, without refreshing | Next.js, Supabase, cron worker |
 
 ---
@@ -55,11 +57,16 @@ During my internship with [Community Organizing and Family Issues (COFI)](https:
 
 ### MortgageMatch: exploring mortgage lending in Illinois
 
-For a Data for Decisions team project at UChicago, I helped develop [MortgageMatch](https://github.com/uchicago-2026-capp30122/project-data-4-decisions), an interactive dashboard of mortgage approval and denial patterns across Illinois.
+For a Data for Decisions team project at UChicago, I helped develop [MortgageMatch](https://github.com/gmedranotorres/mortgagematch), an interactive dashboard of mortgage approval and denial patterns across Illinois. My copy includes fixes I made after the course, such as a corrected Census join and income filter.
 
 - Combined application-level Home Mortgage Disclosure Act (HMDA) records, county indicators from the Census American Community Survey, and HMDA lender data
 - The pipeline downloads, cleans, and merges the sources, and builds approval outcomes, income ranges, and loan amount bands
 - Users filter applicants by age and income and compare outcomes across counties, lenders, and income groups
+
+### Also in 2026
+
+- **Invenergy transformer data pipeline** (UChicago Data Science Clinic, client project): a Python pipeline that extracts data from power-transformer PDF reports, such as nameplates, oil and dissolved-gas lab reports, and electrical field tests, and loads it into structured database tables for a renewable-energy company
+- **Predicting next-day WTI crude oil direction** (team project, Machine Learning for Public Policy): a classification dataset combining market and macro-financial variables with GDELT oil-news coverage, comparing regularized logistic regression, random forests, XGBoost, and a neural network on a time-ordered split
 
 ### More from Design, Build, Ship
 
@@ -76,14 +83,14 @@ Other projects from the same course:
 
 I began my career in Peru, where I studied fisheries engineering and researched food technology and the sustainable use of aquatic resources. My undergraduate research studied how a clay-derived additive affects the texture and stability of gel products made from giant squid (*Dosidicus gigas*), asking how an abundant marine resource can become a higher-value product. A semester in Spain added hands-on food-science research.
 
-I then moved into business intelligence at Baufest Peru and Teleperformance Peru, where I:
+I then moved into business intelligence at Teleperformance Peru (2021–2025) and Baufest Peru (2025), where I:
 
 - Extracted and transformed data from SQL sources
-- Built and maintained 10 Power BI dashboards, with measures and indicators in DAX
+- Built and maintained more than 30 Power BI dashboards (20+ at Teleperformance, 10 at Baufest), with measures and indicators in DAX
 - Turned stakeholder questions into measurable reporting requirements
 - Explained findings to colleagues with different levels of technical experience
 
-That experience taught me that a dashboard is only valuable when its definitions are trustworthy and its audience knows what to do with the information. At UChicago, I am bringing these parts of my background together to work on environmental and public-sector questions, especially enforcement, resource allocation, and access to services.
+That experience taught me that a dashboard is only valuable when its definitions are trustworthy and its audience knows what to do with the information. Since moving to Chicago, I have also interned with COFI and tutored K–8 students through UChicago's Neighborhood Schools Program. At UChicago, I am bringing these parts of my background together to work on environmental and public-sector questions, especially enforcement, resource allocation, and access to services.
 
 ---
 
@@ -100,8 +107,8 @@ That experience taught me that a dashboard is only valuable when its definitions
 
 | Area | Tools and methods |
 | --- | --- |
-| Analysis and modeling | Python, R, Stata, pandas, NumPy, scikit-learn, statsmodels |
-| Data management | SQL, PostgreSQL, Supabase, DuckDB, SQLite, ETL workflows |
+| Analysis and modeling | Python, R, SAS, Stata, pandas, NumPy, scikit-learn, statsmodels, XGBoost |
+| Data management | SQL, SSMS, PostgreSQL, Supabase, DuckDB, SQLite, ETL workflows |
 | Web apps and dashboards | Dash, Streamlit, Next.js, TypeScript, JavaScript, Leaflet, Altair |
 | Visualization and mapping | Power BI, DAX, Excel, GeoJSON, ArcGIS, QGIS |
 | Search and retrieval | Elasticsearch, ChromaDB |
