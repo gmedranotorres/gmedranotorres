@@ -20,7 +20,7 @@ I enjoy working through the entire life of a data project: understanding the pro
 | [**State Housing Reform Simulator**](https://github.com/gmedranotorres/housing-reform-simulator) · [live](https://wisconsin-housing-reform.streamlit.app/) | Estimates how many more homes a state gets from ADUs, no parking minimums, or lower fees, with a range for each | Python, Streamlit, Census data |
 | [**COFI Community Outreach Dashboard**](https://github.com/gmedranotorres/cofi-dashboard) · [live](https://gmedranotorres.github.io/cofi-dashboard/) | Maps a nonprofit's door-knocking and outreach across Chicago neighborhoods, updated from field reports | JavaScript, Leaflet, Google Apps Script |
 | [**WTI Oil Direction Classifier**](https://github.com/gmedranotorres/crude-classifiers) | Predicts whether crude oil prices rise the next day from market data and news coverage, comparing six models (team project) | Python, scikit-learn, XGBoost, PyTorch |
-| [**MortgageMatch**](https://github.com/gmedranotorres/mortgagematch) | Dashboard of mortgage approvals and denials across Illinois counties, lenders, and incomes | Python, pandas, Dash, Altair |
+| [**MortgageMatch**](https://github.com/gmedranotorres/mortgagematch) · [live](https://mortgagematch.onrender.com) | Dashboard of mortgage approvals and denials across Illinois counties, lenders, and incomes | Python, pandas, Dash, Altair |
 | [**Estaciones**](https://github.com/gmedranotorres/estaciones) · [live](https://projectdbs-a5-live-data-system.vercel.app) | Follows Divvy bike stations live, without refreshing | Next.js, Supabase, cron worker |
 
 ---
@@ -58,7 +58,7 @@ During my internship with [Community Organizing and Family Issues (COFI)](https:
 
 ### MortgageMatch: exploring mortgage lending in Illinois
 
-For a Data for Decisions team project at UChicago, I helped develop [MortgageMatch](https://github.com/gmedranotorres/mortgagematch), an interactive dashboard of mortgage approval and denial patterns across Illinois. My copy includes fixes I made after the course, such as a corrected Census join and income filter.
+For a Data for Decisions team project at UChicago, I helped develop [MortgageMatch](https://github.com/gmedranotorres/mortgagematch), an interactive dashboard of mortgage approval and denial patterns across Illinois ([live demo](https://mortgagematch.onrender.com); the first visit can take a minute to wake up). My copy includes fixes I made after the course, such as a corrected Census join and income filter.
 
 - Combined application-level Home Mortgage Disclosure Act (HMDA) records, county indicators from the Census American Community Survey, and HMDA lender data
 - The pipeline downloads, cleans, and merges the sources, and builds approval outcomes, income ranges, and loan amount bands
