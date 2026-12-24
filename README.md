@@ -25,7 +25,42 @@ I enjoy working through the entire life of a data project: understanding the pro
 
 ---
 
-## Projects with a practical purpose
+## More projects
+
+### Also in 2026
+
+- **Invenergy transformer data pipeline** (UChicago Data Science Clinic, client project): a Python pipeline that extracts data from power-transformer PDF reports, such as nameplates, oil and dissolved-gas lab reports, and electrical field tests, and loads it into structured database tables for a renewable-energy company
+- **[Predicting next-day WTI crude oil direction](https://github.com/gmedranotorres/crude-classifiers)** (team project, Machine Learning for Public Policy): a classification dataset combining market and macro-financial variables with GDELT oil-news coverage, comparing regularized logistic regression, random forests, XGBoost, and a neural network on a time-ordered split
+
+### More from Design, Build, Ship
+
+Other projects from the same course:
+
+- [**Estaciones**](https://github.com/gmedranotorres/estaciones): a [live Divvy station tracker](https://projectdbs-a5-live-data-system.vercel.app) that updates only the stations that changed
+- [**Seguimiento**](https://github.com/gmedranotorres/seguimiento): a [job-application tracker](https://seguimiento-omega-one.vercel.app) built around a weekly follow-up check-in, with sign-in and job search
+- [**Hyde Park Study Spots**](https://github.com/gmedranotorres/hyde-park-study-spots): a [study-spot guide](https://hyde-park-study-spots.vercel.app) for UChicago students, built on three mood boards and my own design system
+- [**Landing page prototypes**](https://github.com/gmedranotorres/landing-page-prototypes): [twenty-five versions](https://gmedranotorres.github.io/landing-page-prototypes/) of my landing page, from wide exploration to one final design
+
+---
+
+## Methods and technology
+
+| Area | Tools and methods |
+| --- | --- |
+| Analysis and modeling | Python, R, SAS, Stata, pandas, NumPy, scikit-learn, statsmodels, XGBoost |
+| Data management | SQL, SSMS, PostgreSQL, Supabase, DuckDB, SQLite, ETL workflows |
+| Web apps and dashboards | Dash, Streamlit, Next.js, TypeScript, JavaScript, Leaflet, Altair |
+| Visualization and mapping | Power BI, DAX, Excel, GeoJSON, ArcGIS, QGIS |
+| Search and retrieval | Elasticsearch, ChromaDB |
+| Development | Git, GitHub, GitHub Pages, Vercel, Google Apps Script, Flask |
+| Policy research | Causal inference, program evaluation, econometrics, geospatial analysis |
+
+---
+
+## More about me and my work
+
+<details>
+<summary><b>Projects with a practical purpose: what I built and how</b></summary>
 
 ### Patrocinio: which Chicago employers sponsor visas for data jobs
 
@@ -64,23 +99,10 @@ For a Data for Decisions team project at UChicago, I helped develop [MortgageMat
 - The pipeline downloads, cleans, and merges the sources, and builds approval outcomes, income ranges, and loan amount bands
 - Users filter applicants by age and income and compare outcomes across counties, lenders, and income groups
 
-### Also in 2026
+</details>
 
-- **Invenergy transformer data pipeline** (UChicago Data Science Clinic, client project): a Python pipeline that extracts data from power-transformer PDF reports, such as nameplates, oil and dissolved-gas lab reports, and electrical field tests, and loads it into structured database tables for a renewable-energy company
-- **[Predicting next-day WTI crude oil direction](https://github.com/gmedranotorres/crude-classifiers)** (team project, Machine Learning for Public Policy): a classification dataset combining market and macro-financial variables with GDELT oil-news coverage, comparing regularized logistic regression, random forests, XGBoost, and a neural network on a time-ordered split
-
-### More from Design, Build, Ship
-
-Other projects from the same course:
-
-- [**Estaciones**](https://github.com/gmedranotorres/estaciones): a [live Divvy station tracker](https://projectdbs-a5-live-data-system.vercel.app) that updates only the stations that changed
-- [**Seguimiento**](https://github.com/gmedranotorres/seguimiento): a [job-application tracker](https://seguimiento-omega-one.vercel.app) built around a weekly follow-up check-in, with sign-in and job search
-- [**Hyde Park Study Spots**](https://github.com/gmedranotorres/hyde-park-study-spots): a [study-spot guide](https://hyde-park-study-spots.vercel.app) for UChicago students, built on three mood boards and my own design system
-- [**Landing page prototypes**](https://github.com/gmedranotorres/landing-page-prototypes): [twenty-five versions](https://gmedranotorres.github.io/landing-page-prototypes/) of my landing page, from wide exploration to one final design
-
----
-
-## The path that brought me here
+<details>
+<summary><b>The path that brought me here</b></summary>
 
 I began my career in Peru, where I studied fisheries engineering and researched food technology and the sustainable use of aquatic resources. My undergraduate research studied how a clay-derived additive affects the texture and stability of gel products made from giant squid (*Dosidicus gigas*), asking how an abundant marine resource can become a higher-value product. A semester in Spain added hands-on food-science research.
 
@@ -93,38 +115,28 @@ I then moved into business intelligence at Teleperformance Peru (2021–2025) an
 
 That experience taught me that a dashboard is only valuable when its definitions are trustworthy and its audience knows what to do with the information. Since moving to Chicago, I have also interned with COFI and tutored K–8 students through UChicago's Neighborhood Schools Program. At UChicago, I am bringing these parts of my background together to work on environmental and public-sector questions, especially enforcement, resource allocation, and access to services.
 
----
+</details>
 
-## Questions that motivate me
+<details>
+<summary><b>Questions that motivate me</b></summary>
 
 - How can environmental monitoring data lead to stronger enforcement and better policy?
 - Where are public services or community outreach failing to reach the people who need them?
 - When can machine learning improve targeting while keeping decisions transparent?
 - How can maps make geographic inequality easier to see and address?
 
----
+</details>
 
-## Methods and technology
-
-| Area | Tools and methods |
-| --- | --- |
-| Analysis and modeling | Python, R, SAS, Stata, pandas, NumPy, scikit-learn, statsmodels, XGBoost |
-| Data management | SQL, SSMS, PostgreSQL, Supabase, DuckDB, SQLite, ETL workflows |
-| Web apps and dashboards | Dash, Streamlit, Next.js, TypeScript, JavaScript, Leaflet, Altair |
-| Visualization and mapping | Power BI, DAX, Excel, GeoJSON, ArcGIS, QGIS |
-| Search and retrieval | Elasticsearch, ChromaDB |
-| Development | Git, GitHub, GitHub Pages, Vercel, Google Apps Script, Flask |
-| Policy research | Causal inference, program evaluation, econometrics, geospatial analysis |
-
----
-
-## How I approach a project
+<details>
+<summary><b>How I approach a project</b></summary>
 
 1. **Begin with the decision.** Who needs the analysis, and what should they be able to do with it?
 2. **Examine the data honestly.** Missing values, inconsistent definitions, and duplicates come before modeling.
 3. **Build a traceable workflow.** Someone else should be able to follow every step and assumption.
 4. **Challenge the result.** Is the interpretation supported by the evidence?
 5. **Deliver for the audience.** A model, map, dashboard, or written explanation, always in a form its users can use.
+
+</details>
 
 ---
 
