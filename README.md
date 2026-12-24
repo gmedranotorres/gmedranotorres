@@ -16,6 +16,7 @@ I enjoy working through the entire life of a data project: understanding the pro
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [**Vigilancia**](https://github.com/gmedranotorres/vigilancia-chicago) · [live](https://vigilancia-chicago.streamlit.app) | Compares EPA inspections, penalties, and follow-through in Chicago's environmental justice neighborhoods and the rest of the city | Python, Polars, Streamlit, pydeck, EPA data |
 | [**Patrocinio**](https://github.com/gmedranotorres/patrocinio) · [live](https://projectdbspatrociniov2.vercel.app) | Shows which Chicago employers file visas for data roles, and which of them are hiring now | Next.js, TypeScript, Supabase, Python |
 | [**State Housing Reform Simulator**](https://github.com/gmedranotorres/housing-reform-simulator) · [live](https://wisconsin-housing-reform.streamlit.app/) | Estimates how many more homes a state gets from ADUs, no parking minimums, or lower fees, with a range for each | Python, Streamlit, Census data |
 | [**COFI Community Outreach Dashboard**](https://github.com/gmedranotorres/cofi-dashboard) · [live](https://gmedranotorres.github.io/cofi-dashboard/) | Maps a nonprofit's door-knocking and outreach across Chicago neighborhoods, updated from field reports | JavaScript, Leaflet, Google Apps Script |
@@ -47,9 +48,9 @@ Other projects from the same course:
 
 | Area | Tools and methods |
 | --- | --- |
-| Analysis and modeling | Python, R, SAS, Stata, pandas, NumPy, scikit-learn, statsmodels, XGBoost |
+| Analysis and modeling | Python, R, SAS, Stata, pandas, Polars, NumPy, scikit-learn, statsmodels, XGBoost |
 | Data management | SQL, SSMS, PostgreSQL, Supabase, DuckDB, SQLite, ETL workflows |
-| Web apps and dashboards | Dash, Streamlit, Next.js, TypeScript, JavaScript, Leaflet, Altair |
+| Web apps and dashboards | Dash, Streamlit, Next.js, TypeScript, JavaScript, Leaflet, Altair, pydeck |
 | Visualization and mapping | Power BI, DAX, Excel, GeoJSON, ArcGIS, QGIS |
 | Search and retrieval | Elasticsearch, ChromaDB |
 | Development | Git, GitHub, GitHub Pages, Vercel, Google Apps Script, Flask |
@@ -61,6 +62,16 @@ Other projects from the same course:
 
 <details>
 <summary><b>Projects with a practical purpose: what I built and how</b></summary>
+
+### Vigilancia: environmental enforcement in Chicago's neighborhoods
+
+When an environmental violation is found at a Chicago facility, what happens next, and does it depend on the neighborhood? [Vigilancia](https://vigilancia-chicago.streamlit.app) ([code](https://github.com/gmedranotorres/vigilancia-chicago)) follows U.S. EPA and Illinois EPA records for air, water, and hazardous waste facilities since 2010, and compares the city's environmental justice (EJ) neighborhoods with the rest of the city.
+
+- Combined about 8 GB of EPA enforcement records, including a 16.8 GB water discharge file filtered down to Chicago, with the city's 2023 EJ Index, Census tracts, and 2020 population
+- Facilities in EJ neighborhoods are inspected about twice as often (22% against 12%), and violators there are more likely to pay a penalty (35% against 20%)
+- Found the exception in water: 8 of 13 EJ permits with violations got no recorded response within a year, against 1 of 22 elsewhere, mostly industrial sites on the Southeast Side
+- Checked state records to rule out missing data, and caught and fixed my own errors along the way, such as misplaced water permits and penalties recorded twice
+- Built a map app where anyone can explore tracts and facilities, with 95% ranges on every comparison
 
 ### Patrocinio: which Chicago employers sponsor visas for data jobs
 
