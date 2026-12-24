@@ -66,7 +66,7 @@ For a Data for Decisions team project at UChicago, I helped develop [MortgageMat
 ### Also in 2026
 
 - **Invenergy transformer data pipeline** (UChicago Data Science Clinic, client project): a Python pipeline that extracts data from power-transformer PDF reports, such as nameplates, oil and dissolved-gas lab reports, and electrical field tests, and loads it into structured database tables for a renewable-energy company
-- **Predicting next-day WTI crude oil direction** (team project, Machine Learning for Public Policy): a classification dataset combining market and macro-financial variables with GDELT oil-news coverage, comparing regularized logistic regression, random forests, XGBoost, and a neural network on a time-ordered split
+- **[Predicting next-day WTI crude oil direction](https://github.com/gmedranotorres/crude-classifiers)** (team project, Machine Learning for Public Policy): a classification dataset combining market and macro-financial variables with GDELT oil-news coverage, comparing regularized logistic regression, random forests, XGBoost, and a neural network on a time-ordered split
 
 ### More from Design, Build, Ship
 
