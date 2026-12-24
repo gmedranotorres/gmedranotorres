@@ -1,4 +1,4 @@
-# Gabriela Medrano Torres 👋
+# Gabriela Medrano T 👋
 
 ### Turning data into clearer decisions for policy, communities, and the environment
 
